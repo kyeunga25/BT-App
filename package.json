@@ -118,7 +118,7 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-hook-form": "^7.41.5",
-    "react-router-dom": "^7.18.3",
+    "react-router-dom": "^7.18.8",
     "uuid": "^11.1.1"
   },
   "devDependencies": {
@@ -275,7 +275,8 @@
   "overrides": {
     "qs": "^6.17.0",
     "sockjs": {
-      "uuid": "^11.1.1"
+      "uuid": "^11.1.1",
+      "websocket-driver": "0.8.3"
     },
     "@firebase/firestore": {
       "@grpc/grpc-js": "^1.13.7"
@@ -289,6 +290,12 @@
     "minimatch@3": {
       "brace-expansion": "^1.1.21"
     },
-    "minimatch@>=7 <11.0.1": "11.0.5"
+    "minimatch@>=7 <11.0.1": "11.0.27",
+    "semver@~7.7.3": "7.8.6",
+    "tar@7": "8.2.1",
+    "parse5@7": "8.1.1",
+    "css-what@<8.1.0": "8.1.0",
+    "domutils@<4.1.0": "4.1.2",
+    "css-select@<7": "7.0.0"
   }
 }
